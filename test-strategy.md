@@ -128,7 +128,7 @@ Statuses: New, Open, Fixed, Closed, Rejected. All findings are logged in the def
 | **Test strategy** | This document |
 | **Test plan** | [Test plan](test-plan.md) |
 | **Checklist** | [Checklist](checklist.md) |
-| **Test cases** | [Test cases](test-cases/README.md) |
+| **Test cases** | [Test cases](test-cases/) |
 | **Defects** | [Defects](defects.md) |
 | **Traceability** | Checklist ref column (test cases) and Test case ID column (checklist) |
 | **Results summary** | Test Plan, section 8 |
