@@ -257,26 +257,3 @@ Some products have no wishlist button, regardless of stock.
 | Status | New |
 
 Some "In stock" products have no "Add to cart" button, while some "Out of stock" products show it and reject the request afterwards.
-
-## Legend
-
-
-### Type
-
-- **Defect:** Behavior contradicts a reasonable expectation or a recognized standard (for example OWASP, WCAG), or the site's own rules. The related test case fails.
-- **Observation:** Acceptable for a demo but weak in production, or not verifiable. The related test case passes and the finding is noted.
-- **Enhancement:** A missing feature, not a malfunction.
-
-### Severity (technical impact)
-
-- **Critical:** Blocks a core journey, no workaround.
-- **Major:** Feature wrong, workaround exists.
-- **Minor:** Small functional or data issue.
-- **Trivial:** Cosmetic.
-
-### Priority (how soon it should be fixed)
-
-- **High:** Fix first: a core journey, money, accounts or data is at real risk.
-- **Medium:** Fix in the normal course: visible to many users, or a security or compliance concern, but no core journey is blocked.
-- **Low:** Fix when time allows: rare, cosmetic, or has an easy workaround.
-- **Note:** Severity and priority are different. For example, missing currency on prices is Trivial in severity but Medium in priority, because it appears on every page of a shop.
